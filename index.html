@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        body {
+            padding: 0;
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(30, 29, 29);
+        }
+
+        .container {
+            max-width: 400px;
+            border: 1px solid yellow;
+            min-height: 600px;
+            background-color: rgb(37, 35, 35);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+        }
+
+        .box {
+            min-width: 400px;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+
+        #profile {
+            width: 150px;
+            border-radius: 50%;
+            border: 2px solid white;
+        }
+
+        .buttons button {
+            height: 30px;
+            color: white;
+            background-color: green;
+            border: none;
+            border-radius: 5px;
+            margin: 20px 10px;
+            flex-direction: none;
+        }
+
+        .buttons button:hover {
+            background-color: rgb(0, 128, 0);
+            cursor: pointer;
+            transform: scale(1.05);
+            transition: 0.5s;
+        }
+
+        .logo img {
+            width: 30px;
+            background-color: white;
+            border-radius: 5px;
+            margin: 10px;
+        }
+
+        .logo img:hover{
+            cursor: pointer;
+            transform: scale(1.05);
+            transition: 0.1s;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            <h2>Shivansh Mehra</h2>
+            <img id="profile" src="images/Tajmahal image.jpg" alt="profile photo">
+            <div class="buttons">
+            <button>View Portfolio</button>
+            <button>Major Projects</button>
+            </div>
+        </div>
+
+        <div class="logo">
+            <img src="images/icons8-linkedin-50.png" alt="LinkedIn image">
+            <img src="images/icons8-github-50.png" alt="GitHub image">
+            <img src="images/icons8-x-50(1).png" alt="X image">
+        </div>
+    </div>
+</body>
+</html>
